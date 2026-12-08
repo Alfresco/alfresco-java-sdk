@@ -4,7 +4,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.0.9</version>
+    <version>4.2.0</version>
     <relativePath />
   </parent>
   <groupId>org.alfresco</groupId>
@@ -99,50 +99,10 @@
         <artifactId>commons-fileupload</artifactId>
         <version>${common-fileupload.version}</version>
       </dependency>
-      <!--
-        Explicitly adding this dependency to resolve https://hyland.atlassian.net/browse/PRODSEC-10532.
-        Reason:
-          - spring-security-oauth2-client (via spring-security-oauth2-jose:6.5.1) currently brings in
-            com.nimbusds:nimbus-jose-jwt:9.37.3, which is vulnerable (CVE-2025-53864).
-          - A fixed version is available starting from nimbus-jose-jwt:10.0.2 (we are using 10.5 here).
-        Future scope:
-          - Once spring-security-oauth2-client updates to depend on a safe version (>= 10.0.2),
-            this explicit dependency override can be removed.
-      -->
-      <dependency>
-        <groupId>com.nimbusds</groupId>
-        <artifactId>nimbus-jose-jwt</artifactId>
-        <version>${com.nimbusds.outh2.sdk.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.commons</groupId>
-        <artifactId>commons-lang3</artifactId>
-        <version>${org.apache.common-lang-3.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.activemq</groupId>
-        <artifactId>activemq-client</artifactId>
-        <version>${activemq-client.version}</version>
-      </dependency>
       <dependency>
         <groupId>org.bouncycastle</groupId>
         <artifactId>bcprov-jdk18on</artifactId>
         <version>${dependency.bouncycastle.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>com.fasterxml.jackson.core</groupId>
-        <artifactId>jackson-databind</artifactId>
-        <version>${dependency.jackson-databind.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>tools.jackson.core</groupId>
-        <artifactId>jackson-databind</artifactId>
-        <version>${dependency.tools-jackson-databind.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>com.fasterxml.jackson.core</groupId>
-        <artifactId>jackson-annotations</artifactId>
-        <version>${dependency.jackson-annotations.version}</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
@@ -180,19 +140,15 @@
     <maven.compiler.target>${java.version}</maven.compiler.target>
     <maven.compiler.release>${java.release}</maven.compiler.release>
     <argLine>--add-opens java.base/java.lang=ALL-UNNAMED</argLine>
-    <spring-cloud.version>2025.1.4</spring-cloud.version>
+    <spring-cloud.version>2026.0.0</spring-cloud.version>
     <swagger-core.version>1.5.20</swagger-core.version>
     <common-fileupload.version>1.6.0</common-fileupload.version>
     <license-maven-plugin.version>3.0</license-maven-plugin.version>
     <third-party-license-maven-plugin.version>2.0.1</third-party-license-maven-plugin.version>
-    <acs-event-model.version>1.1.0-A.1</acs-event-model.version>
-    <com.nimbusds.outh2.sdk.version>10.5</com.nimbusds.outh2.sdk.version>
-    <org.apache.common-lang-3.version>3.20.0</org.apache.common-lang-3.version>
-    <activemq-client.version>6.2.5</activemq-client.version>
-    <dependency.bouncycastle.version>1.84</dependency.bouncycastle.version>
-    <dependency.jackson-databind.version>2.22.1</dependency.jackson-databind.version>
-    <dependency.tools-jackson-databind.version>3.2.0</dependency.tools-jackson-databind.version>
-    <dependency.jackson-annotations.version>2.22</dependency.jackson-annotations.version>
+    <acs-event-model.version>1.2.0</acs-event-model.version>
+    <dependency.bouncycastle.version>1.87</dependency.bouncycastle.version>
+    <jackson-2-bom.version>2.23.0</jackson-2-bom.version>
+    <jackson-bom.version>3.3.0</jackson-bom.version>
   </properties>
   <repositories>
     <repository>
@@ -365,7 +321,6 @@ limitations under the License.]]>
           <plugin>
             <groupId>org.apache.maven.plugins</groupId>
             <artifactId>maven-source-plugin</artifactId>
-            <version>3.4.0</version>
             <executions>
               <execution>
                 <id>attach-sources</id>
