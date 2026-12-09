@@ -17,20 +17,9 @@
   <description>Sample application of the Java SDK</description>
 
   <properties>
-    <dependency.bouncycastle.version>1.87</dependency.bouncycastle.version>
-    <jackson-2-bom.version>2.23.0</jackson-2-bom.version>
-    <jackson-bom.version>3.3.0</jackson-bom.version>
+    <!-- Spring Boot 4.2.0 manages Tomcat 11.0.27, which has known vulnerabilities -->
+    <tomcat.version>11.0.29</tomcat.version>
   </properties>
-
-  <dependencyManagement>
-    <dependencies>
-      <dependency>
-        <groupId>org.bouncycastle</groupId>
-        <artifactId>bcprov-jdk18on</artifactId>
-        <version>${dependency.bouncycastle.version}</version>
-      </dependency>
-    </dependencies>
-  </dependencyManagement>
 
   <distributionManagement>
     <repository>

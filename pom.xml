@@ -99,11 +99,6 @@
         <artifactId>commons-fileupload</artifactId>
         <version>${common-fileupload.version}</version>
       </dependency>
-      <dependency>
-        <groupId>org.bouncycastle</groupId>
-        <artifactId>bcprov-jdk18on</artifactId>
-        <version>${dependency.bouncycastle.version}</version>
-      </dependency>
     </dependencies>
   </dependencyManagement>
 
@@ -146,9 +141,6 @@
     <license-maven-plugin.version>3.0</license-maven-plugin.version>
     <third-party-license-maven-plugin.version>2.0.1</third-party-license-maven-plugin.version>
     <acs-event-model.version>1.2.0</acs-event-model.version>
-    <dependency.bouncycastle.version>1.87</dependency.bouncycastle.version>
-    <jackson-2-bom.version>2.23.0</jackson-2-bom.version>
-    <jackson-bom.version>3.3.0</jackson-bom.version>
   </properties>
   <repositories>
     <repository>
