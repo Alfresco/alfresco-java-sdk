@@ -139,7 +139,7 @@
     <swagger-core.version>1.5.20</swagger-core.version>
     <common-fileupload.version>1.6.0</common-fileupload.version>
     <license-maven-plugin.version>3.0</license-maven-plugin.version>
-    <third-party-license-maven-plugin.version>2.0.1</third-party-license-maven-plugin.version>
+    <third-party-license-maven-plugin.version>2.10.1</third-party-license-maven-plugin.version>
     <acs-event-model.version>1.2.0</acs-event-model.version>
   </properties>
   <repositories>
