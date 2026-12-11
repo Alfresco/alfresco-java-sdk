@@ -18,7 +18,7 @@
 
   <properties>
     <!-- Spring Boot 4.2.0 manages Tomcat 11.0.27, which has known vulnerabilities -->
-    <tomcat.version>11.0.29</tomcat.version>
+    <tomcat.version>11.0.30</tomcat.version>
   </properties>
 
   <distributionManagement>
