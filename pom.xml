@@ -4,7 +4,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.2.0</version>
+    <version>4.2.1</version>
     <relativePath />
   </parent>
   <groupId>org.alfresco</groupId>
@@ -128,7 +128,7 @@
     <java.release>${java.version}</java.release>
     <maven.compiler.release>${java.release}</maven.compiler.release>
     <argLine>--add-opens java.base/java.lang=ALL-UNNAMED</argLine>
-    <spring-cloud.version>2026.0.0</spring-cloud.version>
+    <spring-cloud.version>2026.0.1</spring-cloud.version>
     <swagger-core.version>1.6.17</swagger-core.version>
     <common-fileupload.version>1.6.0</common-fileupload.version>
     <license-maven-plugin.version>3.0</license-maven-plugin.version>
