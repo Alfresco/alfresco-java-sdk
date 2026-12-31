@@ -5,7 +5,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.2.0</version>
+    <version>4.2.1</version>
     <relativePath />
   </parent>
 
@@ -15,11 +15,6 @@
   <packaging>pom</packaging>
   <name>Alfresco :: Java SDK :: Samples</name>
   <description>Sample application of the Java SDK</description>
-
-  <properties>
-    <!-- Spring Boot 4.2.0 manages Tomcat 11.0.27, which has known vulnerabilities -->
-    <tomcat.version>11.0.30</tomcat.version>
-  </properties>
 
   <distributionManagement>
     <repository>
